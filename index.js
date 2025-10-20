@@ -50,3 +50,147 @@
 // }else{
 //     console.log(false)
 // }
+//
+// const scores100 = [100,100,100,500]
+// function score() {
+//     if (scores100[0] === 100 && scores100[1] === 100) {
+//         return true;
+//     }else if(scores100[1] === 100 && scores100[2] === 100) {
+//         return true;
+//     }else if(scores100[2] === 100 && scores100[3] === 100){
+//         return true;
+//     }else{
+//         return false;
+//     }
+// }
+//
+// console.log(score())
+
+
+// function inOrder(a,b,c){
+//     if (a<b && b < c){
+//         return true;
+//     }else{
+//         return false;
+//     }
+// }
+//
+// console.log(inOrder(10,13,12))
+
+// function inOrder(a,b,c,equal0k){
+//     if (a<b && b < c){
+//         return true;
+//     }else if(a === b && equal0k === true){
+//         return true;
+//     }else if(a === b && equal0k === false){
+//         return false;
+//     }else if(a === b && b === c && equal0k === true){
+//         return true;
+//     }else if(a === b && b === c && equal0k === false){
+//         return false;
+//     }
+// }
+//
+// console.log(inOrder(10,12,13 ,false))
+
+//new dom homework
+
+// function posNeg(a, b, c) {
+//     if (a > 0 && b > 0 && c > 0) {
+//         return true;
+//     } else if (a < 0 && b < 0 && c > 0) {
+//         return true;
+//     } else if (a < 0 && b > 0 && c < 0) {
+//         return true;
+//     } else if (a > 0 && b < 0 && c < 0) {
+//         return true;
+//     } else {
+//         return false;
+//     }
+// }
+//
+// console.log(posNeg(1, -1, 1));
+
+// function monkeyTrouble(a,b){
+//     if (a===true && b===true || b===false && a===false){
+//         return true
+//     }else{
+//         return false
+//     }
+// }
+//
+// console.log(monkeyTrouble(true,true))
+
+// function sumDouble(a,b){
+//     if (a === b){
+//         return (a + b) * 2;
+//     }else{
+//         return a + b;
+//     }
+// }
+//
+// console.log(sumDouble(2,2));
+
+// function maces10(a, b) {
+//     if (a === 10 || b === 10 || b + a === 10) {
+//         return true;
+//     }else{
+//         return false;
+//     }
+// }
+//
+// console.log(maces10(10,9));
+
+
+// function icyHot(a, b) {
+//     if (a < 0 && b > 100 || b < 0 && a > 100) {
+//         return true;
+//     }else{
+//         return false;
+//     }
+// }
+//
+// console.log(icyHot(-5151,111));
+
+// function in1020(a, b) {
+//     if (a > 10 && a < 20 || b > 10 && b < 20) {
+//         return true;
+//     }else{
+//         return false;
+//     }
+// }
+//
+// console.log(in1020(12,50))
+
+
+// function HasTeen(a, b, c) {
+//     if (a >= 13 && a <= 19 || b >= 13 && b <= 19 || c >= 13 && c <= 19) {
+//         return true;
+//     } else {
+//         return false;
+//     }
+// }
+//
+// console.log(HasTeen(144, 155, 45));
+
+// function LoneTeen(a, b) {
+//     if (a >= 13 && a <= 19) {
+//         return true;
+//     } else if (a >= 13 && a <= 19 && b >= 13 && b <= 19) {
+//         return false;
+//     } else {
+//         return false;
+//     }
+// }
+//
+// console.log(LoneTeen(14, 15));
+
+// function in3050(a,b){
+//     if (a < 30 && a > 50 || b < 30 && b > 50){
+//         return true;
+//     }else{
+//         return false;
+//     }
+// }
+//
+// console.log(in3050(31,60));
