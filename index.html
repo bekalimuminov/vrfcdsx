@@ -8,6 +8,25 @@
     <title>Document</title>
 </head>
 <body>
-<script src="index.js"></script>
+<div>
+    <form id="form">
+        <input type="text" id="title" placeholder="Enter your name">
+        <input type="text" id="description" placeholder="Enter your description">
+        <input type="text" id="img_url" placeholder="Enter your img_url">
+        <select id="category">
+            <option value="Electronics">Electronics</option>
+            <option value="clothing">clothing</option>
+            <option value="Books">Books</option>
+        </select>
+        <select id="condition">
+            <option value="New">New</option>
+            <option value="used">used</option>
+            <option value="broken">broken</option>
+        </select>
+        <button id="submit">send</button>
+    </form>
+    <div id="empty"></div>
+</div>
 </body>
+<script src="./index.js"></script>
 </html>

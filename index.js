@@ -1,196 +1,63 @@
-// const middleWay = [1,6,3]
-// const meddleWay = [4,8,6]
-// console.log(`${middleWay[1]} ${meddleWay[1]}`)
+let form = document.getElementById('form');
+let title = document.getElementById('title');
+let description = document.getElementById('description');
+let img_url = document.getElementById('img_url');
+let category = document.getElementById('category');
+let condition = document.getElementById('condition');
+let submit = document.getElementById('submit');
+let empty = document.getElementById('empty');
 
 
-// const makeEnds = [1,5,4,8]
-// const makeEnds2 = [1,5,4,8]
-// console.log(`${makeEnds[0]} ${makeEnds2[makeEnds.length - 1]}`)
+empty.style.display = 'grid';
+empty.style.gridTemplateColumns = 'repeat(auto-fit, minmax(250px, 1fr))';
+empty.style.gap = '20px';
+empty.style.padding = '20px';
+empty.style.justifyItems = 'center';
+empty.style.background = '#f9f9f9';
 
+form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    formSubmit();
+});
 
-// const double23 = [3,3]
-// function double(){
-//     if(double23[0] === 2 && double23[double23.length-1] === 2 || double23[0] === 3 && double23[double23.length-1] === 3){
-//         return true;
-//     }else {
-//         return false;
-//     }
-// }
-// console.log(double())
+async function formSubmit() {
+    try {
+        let data = {
+            title: title.value,
+            description: description.value,
+            img_url: img_url.value,
+            category: category.value,
+            condition: condition.value
+        };
+        let card = document.createElement('div');
+        card.style.border = '1px solid #ccc';
+        card.style.padding = '10px';
+        card.style.margin = '10px 0';
+        card.style.borderRadius = '10px';
+        card.style.width = '250px';
+        card.style.boxShadow = '0 0 5px rgba(0,0,0,0.1)';
 
-// let plusTwo = [1,2]
-// let plusThree = [3,4]
-// console.log(plusTwo+plusThree)
+        card.innerHTML = `
+            <img src="${data.img_url}" alt="${data.title}" width="100%">
+            <h3>${data.title}</h3>
+            <p>${data.description}</p>
+            <p><strong>Category:</strong> ${data.category}</p>
+            <p><strong>Condition:</strong> ${data.condition}</p>
+        `;
+        empty.appendChild(card);
+        let res = await fetch("https://effective-mobile.duckdns.org/api/docs/", {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(data)
+        });
 
-// let swapEnds = [1,2,3,4]
-// console.log(swapEnds.reverse())
+        let response = await res.json();
+        console.log("Server javobi:", response);
 
-// let max = [1,20,3,4]
-// function maxFunction(){
-//     if (max[0] > max[1] && max[0]>max[2] && max[0] > max[3]){
-//         return max[0]
-//     }else if(max[0] < max[1] && max[1]>max[2] && max[1] > max[3]){
-//         return max[1]
-//     }else if(max[2] > max[0] && max[2]>max[1]&& max[2]<max[3]){
-//         return max[2]
-//     }else {
-//         return max[3]
-//     }
-// }
-// console.log(maxFunction())
-
-
-// let front11 = [1,5,5]
-// let front12 = [8,55,8]
-// console.log(front11[0], front12[0])
-
-// let has23 = [8,3]
-// if (has23[0] === 2 || has23[0] === 3 ||has23[1] === 2 || has23[1] === 3 ) {
-//     console.log(true)
-// }else{
-//     console.log(false)
-// }
-//
-// const scores100 = [100,100,100,500]
-// function score() {
-//     if (scores100[0] === 100 && scores100[1] === 100) {
-//         return true;
-//     }else if(scores100[1] === 100 && scores100[2] === 100) {
-//         return true;
-//     }else if(scores100[2] === 100 && scores100[3] === 100){
-//         return true;
-//     }else{
-//         return false;
-//     }
-// }
-//
-// console.log(score())
-
-
-// function inOrder(a,b,c){
-//     if (a<b && b < c){
-//         return true;
-//     }else{
-//         return false;
-//     }
-// }
-//
-// console.log(inOrder(10,13,12))
-
-// function inOrder(a,b,c,equal0k){
-//     if (a<b && b < c){
-//         return true;
-//     }else if(a === b && equal0k === true){
-//         return true;
-//     }else if(a === b && equal0k === false){
-//         return false;
-//     }else if(a === b && b === c && equal0k === true){
-//         return true;
-//     }else if(a === b && b === c && equal0k === false){
-//         return false;
-//     }
-// }
-//
-// console.log(inOrder(10,12,13 ,false))
-
-//new dom homework
-
-// function posNeg(a, b, c) {
-//     if (a > 0 && b > 0 && c > 0) {
-//         return true;
-//     } else if (a < 0 && b < 0 && c > 0) {
-//         return true;
-//     } else if (a < 0 && b > 0 && c < 0) {
-//         return true;
-//     } else if (a > 0 && b < 0 && c < 0) {
-//         return true;
-//     } else {
-//         return false;
-//     }
-// }
-//
-// console.log(posNeg(1, -1, 1));
-
-// function monkeyTrouble(a,b){
-//     if (a===true && b===true || b===false && a===false){
-//         return true
-//     }else{
-//         return false
-//     }
-// }
-//
-// console.log(monkeyTrouble(true,true))
-
-// function sumDouble(a,b){
-//     if (a === b){
-//         return (a + b) * 2;
-//     }else{
-//         return a + b;
-//     }
-// }
-//
-// console.log(sumDouble(2,2));
-
-// function maces10(a, b) {
-//     if (a === 10 || b === 10 || b + a === 10) {
-//         return true;
-//     }else{
-//         return false;
-//     }
-// }
-//
-// console.log(maces10(10,9));
-
-
-// function icyHot(a, b) {
-//     if (a < 0 && b > 100 || b < 0 && a > 100) {
-//         return true;
-//     }else{
-//         return false;
-//     }
-// }
-//
-// console.log(icyHot(-5151,111));
-
-// function in1020(a, b) {
-//     if (a > 10 && a < 20 || b > 10 && b < 20) {
-//         return true;
-//     }else{
-//         return false;
-//     }
-// }
-//
-// console.log(in1020(12,50))
-
-
-// function HasTeen(a, b, c) {
-//     if (a >= 13 && a <= 19 || b >= 13 && b <= 19 || c >= 13 && c <= 19) {
-//         return true;
-//     } else {
-//         return false;
-//     }
-// }
-//
-// console.log(HasTeen(144, 155, 45));
-
-// function LoneTeen(a, b) {
-//     if (a >= 13 && a <= 19) {
-//         return true;
-//     } else if (a >= 13 && a <= 19 && b >= 13 && b <= 19) {
-//         return false;
-//     } else {
-//         return false;
-//     }
-// }
-//
-// console.log(LoneTeen(14, 15));
-
-// function in3050(a,b){
-//     if (a < 30 && a > 50 || b < 30 && b > 50){
-//         return true;
-//     }else{
-//         return false;
-//     }
-// }
-//
-// console.log(in3050(31,60));
+        form = "";
+    } catch (err) {
+        console.log(err);
+    }
+}

@@ -5,7 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6cde888c-b3d8-4c22-9869-0f93193f5dce" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/img3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/like.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/like2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/uzum_market.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/index.js" afterDir="false" />
     </list>
@@ -31,6 +38,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Dom homework/img&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -39,6 +47,11 @@
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Dom homework\img" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -66,6 +79,25 @@
       <workItem from="1760893581419" duration="10000" />
       <workItem from="1760893637897" duration="28000" />
       <workItem from="1760893757728" duration="711000" />
+      <workItem from="1760958746127" duration="19000" />
+      <workItem from="1760964540975" duration="5000" />
+      <workItem from="1760976091653" duration="7000" />
+      <workItem from="1761226635567" duration="678000" />
+      <workItem from="1761227357963" duration="43000" />
+      <workItem from="1761227431836" duration="400000" />
+      <workItem from="1761227875570" duration="663000" />
+      <workItem from="1761228579325" duration="272000" />
+      <workItem from="1761228884884" duration="515000" />
+      <workItem from="1761229509716" duration="171000" />
+      <workItem from="1761229722197" duration="128000" />
+      <workItem from="1761229866836" duration="99000" />
+      <workItem from="1761230038855" duration="37000" />
+      <workItem from="1761230089562" duration="1832000" />
+      <workItem from="1761236806200" duration="684000" />
+      <workItem from="1761237538479" duration="10000" />
+      <workItem from="1761499695085" duration="32000" />
+      <workItem from="1763041402024" duration="8982000" />
+      <workItem from="1763106070844" duration="1310000" />
     </task>
     <servers />
   </component>
